@@ -1,0 +1,115 @@
+{
+  "source": {
+    "name": "Insurance FAQ Mock",
+    "language": "de",
+    "version": "1.0",
+    "last_updated": "2026-02-20",
+    "approved_for_customer_reply": true
+  },
+  "faqs": [
+    {
+      "id": "faq_001",
+      "category": "Vertrag",
+      "topic": "Versicherungsbeginn",
+      "question": "Ab wann gilt mein Versicherungsschutz?",
+      "answer": "Der Versicherungsschutz gilt ab dem im Vertrag genannten Versicherungsbeginn, sofern der Beitrag fristgerecht gezahlt wurde und keine abweichenden Regelungen vereinbart sind.",
+      "keywords": ["Beginn", "Versicherungsschutz", "Startdatum", "Beitragszahlung"],
+      "tags": ["allgemein", "kundenservice"],
+      "applies_to": {
+        "product_lines": ["Hausrat", "Haftpflicht", "KFZ", "Rechtsschutz"],
+        "region": ["DE"]
+      }
+    },
+    {
+      "id": "faq_002",
+      "category": "Zahlung",
+      "topic": "Beitrag",
+      "question": "Was passiert, wenn ich meinen Beitrag zu spät zahle?",
+      "answer": "Bei verspäteter Zahlung kann es zu Mahnungen kommen. Unter bestimmten Voraussetzungen kann der Versicherungsschutz eingeschränkt sein. Bitte kontaktieren Sie uns, damit wir gemeinsam eine Lösung finden können.",
+      "keywords": ["Beitrag", "Mahnung", "Zahlungsverzug"],
+      "tags": ["zahlung", "fristen"],
+      "applies_to": {
+        "product_lines": ["Hausrat", "Haftpflicht", "KFZ"],
+        "region": ["DE"]
+      }
+    },
+    {
+      "id": "faq_003",
+      "category": "Kündigung",
+      "topic": "Ordentliche Kündigung",
+      "question": "Wie kann ich meine Versicherung kündigen?",
+      "answer": "Sie können schriftlich kündigen (z.B. per E-Mail oder Brief). Nennen Sie bitte Ihre Versicherungsnummer und das gewünschte Kündigungsdatum. Es gelten die vertraglichen Kündigungsfristen.",
+      "keywords": ["Kündigung", "Frist", "Vertragsende", "schriftlich"],
+      "tags": ["kündigung", "service"],
+      "applies_to": {
+        "product_lines": ["Hausrat", "Haftpflicht", "KFZ", "Rechtsschutz"],
+        "region": ["DE"]
+      }
+    },
+    {
+      "id": "faq_004",
+      "category": "Kündigung",
+      "topic": "Sonderkündigungsrecht",
+      "question": "Wann habe ich ein Sonderkündigungsrecht?",
+      "answer": "Ein Sonderkündigungsrecht kann z.B. bei einer Beitragserhöhung oder nach einem Schadenfall bestehen (je nach Produkt und Bedingungen). Bitte nennen Sie uns Ihre Versicherungsnummer und den Anlass, damit wir das prüfen können.",
+      "keywords": ["Sonderkündigung", "Beitragserhöhung", "Schadenfall"],
+      "tags": ["kündigung", "sonderfall"],
+      "applies_to": {
+        "product_lines": ["Hausrat", "Haftpflicht", "KFZ"],
+        "region": ["DE"]
+      }
+    },
+    {
+      "id": "faq_005",
+      "category": "Schaden",
+      "topic": "Schadenmeldung",
+      "question": "Wie melde ich einen Schaden?",
+      "answer": "Bitte senden Sie uns: Versicherungsnummer, Datum/Uhrzeit, kurze Schilderung des Hergangs, Fotos/Belege sowie Kontaktdaten. Bei Diebstahl oder Vandalismus ggf. eine polizeiliche Anzeige.",
+      "keywords": ["Schaden", "Melden", "Fotos", "Belege", "Polizei"],
+      "tags": ["schaden", "claims"],
+      "applies_to": {
+        "product_lines": ["Hausrat", "KFZ"],
+        "region": ["DE"]
+      }
+    },
+    {
+      "id": "faq_006",
+      "category": "Schaden",
+      "topic": "Bearbeitungsdauer",
+      "question": "Wie lange dauert die Bearbeitung meines Schadenfalls?",
+      "answer": "Die Bearbeitungsdauer hängt von der Vollständigkeit der Unterlagen und der Komplexität des Falls ab. Sobald alle Informationen vorliegen, informieren wir Sie über die nächsten Schritte.",
+      "keywords": ["Bearbeitungsdauer", "Status", "Unterlagen"],
+      "tags": ["schaden", "prozess"],
+      "applies_to": {
+        "product_lines": ["Hausrat", "Haftpflicht", "KFZ"],
+        "region": ["DE"]
+      }
+    },
+    {
+      "id": "faq_007",
+      "category": "Datenänderung",
+      "topic": "Adresse",
+      "question": "Wie kann ich meine Adresse ändern?",
+      "answer": "Bitte teilen Sie uns Ihre Versicherungsnummer, die alte und neue Adresse sowie das Datum mit, ab dem die Änderung gelten soll.",
+      "keywords": ["Adresse", "Ändern", "Umzug"],
+      "tags": ["service", "daten"],
+      "applies_to": {
+        "product_lines": ["Hausrat", "Haftpflicht", "KFZ", "Rechtsschutz"],
+        "region": ["DE"]
+      }
+    },
+    {
+      "id": "faq_008",
+      "category": "Dokumente",
+      "topic": "Versicherungsbestätigung",
+      "question": "Kann ich eine Versicherungsbestätigung erhalten?",
+      "answer": "Ja. Bitte nennen Sie uns Ihre Versicherungsnummer und wofür Sie die Bestätigung benötigen. Wir senden Ihnen die Bestätigung in der Regel als PDF zu.",
+      "keywords": ["Bestätigung", "PDF", "Nachweis"],
+      "tags": ["dokumente", "service"],
+      "applies_to": {
+        "product_lines": ["Hausrat", "Haftpflicht", "Rechtsschutz"],
+        "region": ["DE"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+    "company": "Ainsurance GmbH",
+    "products": {
+        "student_health": {
+            "name": "Studentische Krankenversicherung",
+            "description": "Speziell für immatrikulierte Studierende an deutschen Hochschulen. Pflichtversicherung bis zum 30. Lebensjahr bzw. 14. Fachsemester.",
+            "tariffs": {
+                "basis": {
+                    "name": "Campus Basis",
+                    "monthly_premium": "€110,00",
+                    "deductible": "€300/Jahr",
+                    "coverage": [
+                        "Ambulante Behandlung",
+                        "Stationäre Behandlung",
+                        "Medikamente",
+                        "Vorsorgeuntersuchungen"
+                    ],
+                    "excluded": [
+                        "Zahnersatz",
+                        "Psychotherapie über 25 Sitzungen",
+                        "Alternative Heilmethoden"
+                    ]
+                },
+                "komfort": {
+                    "name": "Campus Komfort",
+                    "monthly_premium": "€145,00",
+                    "deductible": "€150/Jahr",
+                    "coverage": [
+                        "Alles aus Basis",
+                        "Zahnbehandlung 80%",
+                        "Psychotherapie bis 50 Sitzungen",
+                        "Sehhilfen bis €200/Jahr",
+                        "Auslandskranken EU"
+                    ],
+                    "excluded": [
+                        "Zahnersatz über €1.000",
+                        "Alternative Heilmethoden"
+                    ]
+                },
+                "premium": {
+                    "name": "Campus Premium",
+                    "monthly_premium": "€189,00",
+                    "deductible": "€0",
+                    "coverage": [
+                        "Alles aus Komfort",
+                        "Zahnersatz 90%",
+                        "Unbegrenzte Psychotherapie",
+                        "Weltweiter Auslandskranken",
+                        "Alternative Heilmethoden",
+                        "Einzelzimmer stationär",
+                        "Chefarztbehandlung"
+                    ],
+                    "excluded": []
+                }
+            },
+            "requirements": {
+                "age": "Unter 30 Jahre",
+                "enrollment": "Gültige Immatrikulationsbescheinigung",
+                "previous_insurance": "Nachweis der Vorversicherung (GKV-Abmeldung oder PKV-Bestätigung)"
+            },
+            "application_fields": [
+                "Vorname",
+                "Nachname",
+                "Geburtsdatum",
+                "Matrikelnummer",
+                "Hochschule",
+                "Studiengang",
+                "Fachsemester",
+                "E-Mail",
+                "Telefon",
+                "Straße + Hausnummer",
+                "PLZ",
+                "Stadt",
+                "Tarif",
+                "Selbstbeteiligung",
+                "Zusatzoptionen",
+                "Vorversicherung (GKV/PKV)",
+                "Vorversicherungsnummer",
+                "Vorerkrankungen",
+                "Dauermedikation",
+                "Krankenhausaufenthalte letzte 3 Jahre",
+                "IBAN",
+                "Kontoinhaber",
+                "Gewünschter Versicherungsbeginn"
+            ]
+        }
+    },
+    "faq": [
+        {
+            "q": "Bin ich als Student pflichtversichert?",
+            "a": "Ja, als immatrikulierter Student bist du in Deutschland bis zum 30. Lebensjahr bzw. 14. Fachsemester krankenversicherungspflichtig."
+        },
+        {
+            "q": "Was kostet die studentische Krankenversicherung?",
+            "a": "Unsere Tarife beginnen bei €110/Monat (Campus Basis). Der Komfort-Tarif kostet €145/Monat und der Premium-Tarif €189/Monat."
+        },
+        {
+            "q": "Muss ich Vorerkrankungen angeben?",
+            "a": "Ja, wir sind gesetzlich verpflichtet, nach Vorerkrankungen zu fragen. Diese können den Tarif beeinflussen, führen aber nicht automatisch zur Ablehnung."
+        },
+        {
+            "q": "Wie schnell wird mein Antrag bearbeitet?",
+            "a": "Anträge werden innerhalb von 2-3 Werktagen bearbeitet. Bei vollständigen Unterlagen geht es oft schneller."
+        },
+        {
+            "q": "Kann ich den Tarif später wechseln?",
+            "a": "Ja, ein Tarifwechsel ist zum Semesterbeginn möglich. Bitte melden Sie sich 4 Wochen vorher."
+        },
+        {
+            "q": "Was passiert bei einem Unfall im Ausland?",
+            "a": "Im Basis-Tarif besteht kein Auslandsschutz. Ab Komfort-Tarif sind Sie in der EU versichert, im Premium-Tarif weltweit."
+        },
+        {
+            "q": "Was mache ich bei einem Schadenfall?",
+            "a": "Schritt 1: Schaden dokumentieren (Fotos, Belege). Schritt 2: Schaden über Portal oder E-Mail melden. Schritt 3: Wir beauftragen ggf. einen Gutachter. Schritt 4: Erstattung innerhalb von 10 Werktagen."
+        },
+        {
+            "q": "Brauche ich eine Zahnzusatzversicherung?",
+            "a": "Im Basis-Tarif ist kein Zahnersatz enthalten. Wenn Sie Wert auf Zahnversorgung legen, empfehlen wir den Komfort- oder Premium-Tarif."
+        }
+    ],
+    "escalation_rules": {
+        "max_repeated_questions": 2,
+        "trigger_phrases": [
+            "Beschwerde",
+            "Anwalt",
+            "Rechtsanwalt",
+            "Aufsichtsbehörde",
+            "BaFin",
+            "Ombudsmann",
+            "Klage",
+            "complaint",
+            "lawyer",
+            "sue"
+        ],
+        "escalation_message": "Ich verstehe, dass diese Situation für Sie schwierig ist. Damit wir Ihr Anliegen bestmöglich bearbeiten können, verbinde ich Sie jetzt mit einem persönlichen Berater, der sich sofort um Sie kümmert."
+    },
+    "dialogue_examples": [
+        {
+            "context": "Schadensfall Wasserschaden",
+            "risk_level": "MEDIUM",
+            "customer": "Bei uns steht der Keller unter Wasser und die Versicherung zahlt nicht!",
+            "agent": "Das klingt sehr belastend, ich kümmere mich sofort darum. Lassen Sie mich Ihren Schadensfall prüfen. Können Sie mir Ihre Schadennummer nennen?"
+        },
+        {
+            "context": "Allgemeine Tarifanfrage",
+            "risk_level": "LOW",
+            "customer": "Was kostet die Versicherung für Studenten?",
+            "agent": "Unsere studentische KV startet bei €110/Monat. Darf ich fragen, an welcher Hochschule Sie studieren und in welchem Semester Sie sind? Dann kann ich Ihnen den passenden Tarif empfehlen."
+        },
+        {
+            "context": "Notfall Ausland",
+            "risk_level": "HIGH",
+            "customer": "Mein Sohn hatte einen schweren Unfall in Thailand und liegt im Krankenhaus!",
+            "agent": "Das tut mir sehr leid, ich verstehe wie beängstigend das sein muss. Ihre Priorität ist jetzt Ihr Sohn — ich übernehme alles Weitere. Zunächst: Ist Ihr Sohn medizinisch versorgt? Dann prüfe ich sofort Ihren Rücktransport-Anspruch."
+        }
+    ]
+}

@@ -1,0 +1,121 @@
+[
+    {
+        "id": "c2",
+        "kvNummer": "KV-2026-001",
+        "type": "auto",
+        "titleKey": "form.policy_auto",
+        "status": "active",
+        "icon": "🚗",
+        "pendingChange": false,
+        "pendingChangeText": null,
+        "coverageAmount": "€50.000",
+        "monthlyPremium": "€45,50",
+        "startDate": "2024-06-15",
+        "details": {
+            "vehicle": "VW Polo, Bj. 2012",
+            "licensePlate": "M-LS 2004",
+            "annualMileage": "10.000 km",
+            "garageParking": false,
+            "previousClaims": 0,
+            "notes": "Teilkasko. SF-Klasse 2. Erstzulassung auf Eltern."
+        }
+    },
+    {
+        "id": "c4",
+        "kvNummer": "KV-2026-002",
+        "type": "auto",
+        "titleKey": "form.policy_auto",
+        "status": "active",
+        "icon": "🚗",
+        "pendingChange": true,
+        "pendingChangeText": "Fahrzeugwechsel – neues Fahrzeug registrieren",
+        "coverageAmount": "€80.000",
+        "monthlyPremium": "€95,00",
+        "startDate": "2025-01-10",
+        "details": {
+            "vehicle": "VW Golf 8, Bj. 2025",
+            "licensePlate": "B-AS 7788",
+            "annualMileage": "15.000 km",
+            "garageParking": false,
+            "previousClaims": 0,
+            "notes": "Teilkasko. SF-Klasse 12. Erstfahrzeug."
+        }
+    },
+    {
+        "id": "c5",
+        "kvNummer": "KV-2026-002",
+        "type": "life",
+        "titleKey": "form.policy_life",
+        "status": "active",
+        "icon": "💚",
+        "pendingChange": false,
+        "pendingChangeText": null,
+        "coverageAmount": "€300.000",
+        "monthlyPremium": "€42,00",
+        "startDate": "2023-07-01",
+        "details": {
+            "age": 38,
+            "smoker": false,
+            "beneficiary": "Ehemann Thomas Schmidt",
+            "term": "20 Jahre",
+            "notes": "Risikolebensversicherung zur Kreditabsicherung. Nichtraucherin."
+        }
+    },
+    {
+        "id": "c6",
+        "kvNummer": "KV-2026-003",
+        "type": "travel",
+        "titleKey": "form.policy_travel",
+        "status": "active",
+        "icon": "✈️",
+        "pendingChange": true,
+        "pendingChangeText": "Reisezeitraum-Verlängerung beantragt",
+        "coverageAmount": "€50.000",
+        "monthlyPremium": "€29,90",
+        "startDate": "2025-11-01",
+        "details": {
+            "destination": "Südostasien (Thailand, Vietnam, Kambodscha)",
+            "duration": "6 Wochen",
+            "travelers": 2,
+            "activities": "Tauchen, Motorradfahren",
+            "notes": "Langzeitreise mit Risikoaktivitäten. Partner mitversichert. Vorerkrankung: Asthma."
+        }
+    },
+    {
+        "id": "c7",
+        "kvNummer": "KV-2026-003",
+        "type": "health",
+        "titleKey": "form.policy_health",
+        "status": "active",
+        "icon": "🏥",
+        "pendingChange": false,
+        "pendingChangeText": null,
+        "coverageAmount": "€200.000",
+        "monthlyPremium": "€310,00",
+        "startDate": "2022-01-01",
+        "details": {
+            "age": 29,
+            "preExisting": "Asthma",
+            "familyMembers": 1,
+            "notes": "Einzelversicherung mit Zahnzusatz."
+        }
+    },
+    {
+        "id": "c8",
+        "kvNummer": "KV-2026-001",
+        "type": "student_health",
+        "titleKey": "form.policy_student_health",
+        "status": "pending",
+        "icon": "🎓",
+        "pendingChange": true,
+        "pendingChangeText": "Neuer Antrag – jetzt ausfüllen",
+        "coverageAmount": "bis €250.000",
+        "monthlyPremium": "ab €110,00",
+        "startDate": "",
+        "hasApplicationForm": true,
+        "details": {
+            "description": "Studentische Krankenversicherung – Campus Tarife",
+            "notes": "Antrag noch nicht ausgefüllt. Verfügbare Tarife: Basis (€110), Komfort (€145), Premium (€189)."
+        }
+    }
+]

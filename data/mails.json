@@ -1,0 +1,59 @@
+[
+    {
+        "id": "m5",
+        "kvNummer": "KV-2026-001",
+        "subject": "Ihr Antrag auf Studentische Krankenversicherung",
+        "from": "studentenbetreuung@ainsurance.de",
+        "to": "laura.schmidt.student@example.com",
+        "date": "2026-02-20T09:00:00Z",
+        "status": "unread",
+        "thread": [
+            {
+                "id": "m5-1",
+                "from": "studentenbetreuung@ainsurance.de",
+                "date": "2026-02-20T09:00:00Z",
+                "body": "Liebe Laura,\n\nvielen Dank für dein Interesse an unserer Studentischen Krankenversicherung.\n\nUm den Prozess abzuschließen, benötigen wir noch einige Angaben von dir. Du kannst den Antrag bequem interaktiv über deinen digitalen KI-Assistenten im Portal ausfüllen.\n\nBei Fragen stehen wir dir jederzeit zur Verfügung.\n\nBeste Grüße,\nDein Ainsurance Studenten-Service"
+            }
+        ]
+    },
+    {
+        "id": "m3",
+        "kvNummer": "KV-2026-002",
+        "subject": "Fahrzeugwechsel – Unterlagen benötigt",
+        "from": "service@ainsurance.de",
+        "to": "anna.schmidt@example.com",
+        "date": "2026-02-15T11:00:00Z",
+        "status": "unread",
+        "thread": [
+            {
+                "id": "m3-1",
+                "from": "service@ainsurance.de",
+                "date": "2026-02-15T11:00:00Z",
+                "body": "Sehr geehrte Frau Schmidt,\n\nfür den Fahrzeugwechsel in Ihrer Kfz-Versicherung benötigen wir folgende Unterlagen:\n\n1. Kopie des neuen Fahrzeugscheins (Zulassungsbescheinigung Teil I)\n2. Kaufvertrag oder Leasingvertrag\n3. Angabe der jährlichen Fahrleistung\n\nBitte laden Sie die Dokumente über Ihr Online-Portal hoch oder antworten Sie auf diese E-Mail.\n\nMit freundlichen Grüßen,\nIhr Ainsurance Team"
+            }
+        ]
+    },
+    {
+        "id": "m4",
+        "kvNummer": "KV-2026-003",
+        "subject": "Reisezeitraum-Verlängerung – Prüfung",
+        "from": "reise@ainsurance.de",
+        "to": "lisa.mueller@example.com",
+        "date": "2026-02-17T14:30:00Z",
+        "status": "read",
+        "thread": [
+            {
+                "id": "m4-1",
+                "from": "lisa.mueller@example.com",
+                "date": "2026-02-16T09:00:00Z",
+                "body": "Hallo,\n\nich möchte meinen Reisezeitraum von 6 auf 10 Wochen verlängern. Ist das möglich und was kostet die Verlängerung?\n\nViele Grüße,\nLisa Müller"
+            },
+            {
+                "id": "m4-2",
+                "from": "reise@ainsurance.de",
+                "date": "2026-02-17T14:30:00Z",
+                "body": "Sehr geehrte Frau Müller,\n\neine Verlängerung auf 10 Wochen ist möglich. Die Zusatzprämie beträgt €45,00 einmalig.\n\nBitte beachten Sie: Da Sie Tauchaktivitäten angegeben haben, benötigen wir für den verlängerten Zeitraum eine aktuelle ärztliche Tauchtauglichkeitsbescheinigung.\n\nMöchten Sie die Verlängerung beauftragen?\n\nMit freundlichen Grüßen,\nIhr Ainsurance Reiseteam"
+            }
+        ]
+    }
+]

@@ -1,0 +1,41 @@
+[
+    {
+        "kvNummer": "KV-2026-001",
+        "password": "demo123",
+        "name": "Laura Schmidt",
+        "email": "laura.schmidt.student@example.com",
+        "phone": "+49 170 1234567",
+        "address": {
+            "street": "Schellingstraße 8",
+            "city": "München",
+            "zip": "80799",
+            "country": "Deutschland"
+        }
+    },
+    {
+        "kvNummer": "KV-2026-002",
+        "password": "demo456",
+        "name": "Anna Schmidt",
+        "email": "anna.schmidt@example.com",
+        "phone": "+49 171 9876543",
+        "address": {
+            "street": "Berliner Allee 45",
+            "city": "Berlin",
+            "zip": "10115",
+            "country": "Deutschland"
+        }
+    },
+    {
+        "kvNummer": "KV-2026-003",
+        "password": "demo789",
+        "name": "Lisa Müller",
+        "email": "lisa.mueller@example.com",
+        "phone": "+49 172 5551234",
+        "address": {
+            "street": "Hauptstraße 8",
+            "city": "Hamburg",
+            "zip": "20095",
+            "country": "Deutschland"
+        }
+    }
+]
